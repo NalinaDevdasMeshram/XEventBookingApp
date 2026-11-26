@@ -71,7 +71,7 @@ XEventBookingApp/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/NalinaDevdasMeshram/XEventBookingApp.git)
 ```
 
 ### 2. Navigate to the project
@@ -92,9 +92,7 @@ Create a `.env` file and configure your environment variables.
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
+
 ```
 
 Start the backend:
